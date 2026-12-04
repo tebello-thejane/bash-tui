@@ -1,0 +1,51 @@
+rep 1
+ fixture 499, 120x30, filter /rg then nav
+  first frame (load+init+render+flush) 757747 us, 499 rows
+  keys /:31220 r:71901 g:61392 j:46528 j:30818 j:13959 esc:71396 j:40508 j:42176 G:59012 g:57056
+  worst 71901 us, visible 499
+ fixture 499, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 934224 us, 499 rows
+  keys /:73488 p:195453 k:152547 1:64416 t:34094
+  worst 195453 us, visible 0
+ synth 2000, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 2603960 us, 2000 rows
+  keys /:87888 p:172232 k:183915 1:200477 t:180159
+  worst 200477 us, visible 293
+ synth 2000, 200x60, nav
+  first frame (load+init+render+flush) 2767957 us, 2000 rows
+  keys j:136457 j:141451 j:112837 pgdn:239020 pgdn:214310 G:216597 g:193624 s:331728 s:277157
+  worst 331728 us, visible 2000
+rep 2
+ fixture 499, 120x30, filter /rg then nav
+  first frame (load+init+render+flush) 805051 us, 499 rows
+  keys /:30869 r:68553 g:60773 j:46390 j:23223 j:12732 esc:59533 j:39490 j:38701 G:68733 g:66238
+  worst 68733 us, visible 499
+ fixture 499, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 887222 us, 499 rows
+  keys /:73947 p:200011 k:153916 1:63086 t:33312
+  worst 200011 us, visible 0
+ synth 2000, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 2569972 us, 2000 rows
+  keys /:87233 p:170723 k:170647 1:201866 t:173963
+  worst 201866 us, visible 293
+ synth 2000, 200x60, nav
+  first frame (load+init+render+flush) 2554540 us, 2000 rows
+  keys j:94411 j:94639 j:95224 pgdn:178399 pgdn:187738 G:186072 g:180918 s:280233 s:242870
+  worst 280233 us, visible 2000
+rep 3
+ fixture 499, 120x30, filter /rg then nav
+  first frame (load+init+render+flush) 810216 us, 499 rows
+  keys /:31124 r:68763 g:62983 j:51225 j:23635 j:12796 esc:69789 j:39902 j:38601 G:54034 g:55903
+  worst 69789 us, visible 499
+ fixture 499, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 891114 us, 499 rows
+  keys /:67613 p:193043 k:143502 1:62511 t:33660
+  worst 193043 us, visible 0
+ synth 2000, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 2604429 us, 2000 rows
+  keys /:89464 p:173852 k:182154 1:206414 t:173173
+  worst 206414 us, visible 293
+ synth 2000, 200x60, nav
+  first frame (load+init+render+flush) 2555503 us, 2000 rows
+  keys j:94869 j:96709 j:93932 pgdn:186875 pgdn:178561 G:186264 g:182736 s:286930 s:245692
+  worst 286930 us, visible 2000

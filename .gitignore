@@ -1,0 +1,9 @@
+# third-party code studied, not ours
+prior-art/
+# benchmark recordings and terminal captures (large, regenerable)
+spike/results/run*/
+spike/results/*.out
+spike/results/*.screen
+spike/results/synth-2000.jsonl
+# renders of a private fixture (regenerate with spike/pkgs/golden.sh)
+spike/results/golden/

@@ -1,0 +1,29 @@
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+all load+init 32595 us, keys 15 us, first frame 59076 us
+FAIL all (./pkgs/../results/golden/all.diff)
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+all_filter_rg load+init 28532 us, keys 1905 us, first frame 57951 us
+FAIL all_filter_rg (./pkgs/../results/golden/all_filter_rg.diff)
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+all_end load+init 28301 us, keys 84 us, first frame 59155 us
+FAIL all_end (./pkgs/../results/golden/all_end.diff)
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+recent load+init 30072 us, keys 1373 us, first frame 59076 us
+FAIL recent (./pkgs/../results/golden/recent.diff)
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+compact load+init 28774 us, keys 24 us, first frame 24195 us
+FAIL compact (./pkgs/../results/golden/compact.diff)
+./pkgs/app.sh: line 34: pk::sort: command not found
+./pkgs/app.sh: line 35: pk::filter: command not found
+help load+init 28801 us, keys 302 us, first frame 89844 us
+FAIL help (./pkgs/../results/golden/help.diff)
+pass 0 fail 6

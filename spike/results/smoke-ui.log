@@ -1,0 +1,155 @@
+== keys: 
+ pkgs   All 3   Recent 7d 1   Diff   Dups                                                                  ● live 18:21 
+ / filter by name or command                                                                                 3 packages 
+╭ Sources ─────────────╮╭ Packages ────────────────────────────────────────────�
+│ 1 ● apt       1      ││  NAME ▲        VERSION    SOURCE    INSTALLED    PATH                                        │
+│ 2 ● loose     1      ││▌ ripgrep       15.1.0-1   apt       3mo ago      /usr/bin/rg                                 │
+│ 3 ● cargo     –      ││  agent         –          loose     –            ~/.local/bin/agent                          │
+│                      ││  日本語ツール  1.0        cargo     3mo ago      –                                           │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      │╰────────────────────────────────────────────────────────�
+│                      │╭ Details ─────────────────────────────────────────────────────�
+│                      ││ ripgrep 15.1.0-1 · apt · system · requested                                                  │
+│                      ││ installed   9 Jun 2026 09:47 · 3mo ago  (mtime:/var/lib/dpkg/info/ripgrep.list)              │
+│                      ││ path        /usr/bin/rg                                                                      │
+│                      ││ bins        rg                                                                               │
+│                      ││  x  remove  sudo apt remove ripgrep                                                          │
+│                      ││  u  upgrade a                                                                                │
+│                      ││  i  info    c                                                                                │
+│                      ││ extra       arch: amd64                                                                      │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+╰──────────────────────╯╰─────────────────────────────────────────�
+ 1 of 3 · sort name · all    ?  help   /  filter   x  remove   u  upgrade   n  recent   d  diff   s  sort   r  refresh  
+== keys: / r
+ pkgs   All 3   Recent 7d 1   Diff   Dups                                                                  ● live 18:21 
+ / r                                                                                                    3 of 3 packages 
+╭ Sources ─────────────╮╭ Packages ────────────────────────────────────────────�
+│ 1 ● apt       1      ││  NAME ▲        VERSION    SOURCE    INSTALLED    PATH                                        │
+│ 2 ● loose     1      ││▌ ripgrep  rg   15.1.0-1   apt       3mo ago      /usr/bin/rg                                 │
+│ 3 ● cargo     –      ││  agent         –          loose     –            ~/.local/bin/agent                          │
+│                      ││  日本語ツール  1.0        cargo     3mo ago      –                                           │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      │╰────────────────────────────────────────────────────────�
+│                      │╭ Details ─────────────────────────────────────────────────────�
+│                      ││ ripgrep 15.1.0-1 · apt · system · requested                                                  │
+│                      ││ installed   9 Jun 2026 09:47 · 3mo ago  (mtime:/var/lib/dpkg/info/ripgrep.list)              │
+│                      ││ path        /usr/bin/rg                                                                      │
+│                      ││ bins        rg                                                                               │
+│                      ││  x  remove  sudo apt remove ripgrep                                                          │
+│                      ││  u  upgrade a                                                                                │
+│                      ││  i  info    c                                                                                │
+│                      ││ extra       arch: amd64                                                                      │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+╰──────────────────────╯╰─────────────────────────────────────────�
+ 1 of 3 · sort name · all                                                          enter  keep   esc  clear   ↑↓  move  
+== keys: esc n
+ pkgs   All 3   Recent 7d 1   Diff   Dups                                                                  ● live 18:21 
+ / filter by name or command                                                                                 3 packages 
+╭ Sources ─────────────╮╭ Recent · 7d ───────────────────────────────────────────
+│ 1 ● apt       1      ││  NAME          VERSION    SOURCE    INSTALLED ▼               PATH                           │
+│ 2 ● loose     1      ││▌ ripgrep       15.1.0-1   apt       3mo ago  23 Sep 18:00     /usr/bin/rg                    │
+│ 3 ● cargo     –      ││  agent         –          loose     –                         ~/.local/bin/agent             │
+│                      ││  日本語ツール  1.0        cargo     3mo ago  23 Sep 18:00     –                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      │╰────────────────────────────────────────────────────────�
+│                      │╭ Details ─────────────────────────────────────────────────────�
+│                      ││ ripgrep 15.1.0-1 · apt · system · requested                                                  │
+│                      ││ installed   9 Jun 2026 09:47 · 3mo ago  (mtime:/var/lib/dpkg/info/ripgrep.list)              │
+│                      ││ path        /usr/bin/rg                                                                      │
+│                      ││ bins        rg                                                                               │
+│                      ││  x  remove  sudo apt remove ripgrep                                                          │
+│                      ││  u  upgrade a                                                                                │
+│                      ││  i  info    c                                                                                │
+│                      ││ extra       arch: amd64                                                                      │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+╰──────────────────────╯╰─────────────────────────────────────────�
+ 1 of 3 · sort installed · recent         ?  help   /  filter   x  remove   u  upgrade   n  recent   d  diff   s  sort  
+== keys: tab j
+ pkgs   All 3   Recent 7d 1   Diff   Dups                                                                  ● live 18:21 
+ / filter by name or command                                                                                 3 packages 
+╭ Sources ─────────────╮╭ Recent · 7d ───────────────────────────────────────────
+│ 1 ● apt       1      ││  NAME          VERSION    SOURCE    INSTALLED ▼               PATH                           │
+│ 2 ● loose     1      ││▌ ripgrep       15.1.0-1   apt       3mo ago  23 Sep 18:00     /usr/bin/rg                    │
+│ 3 ● cargo     –      ││  agent         –          loose     –                         ~/.local/bin/agent             │
+│                      ││  日本語ツール  1.0        cargo     3mo ago  23 Sep 18:00     –                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      │╰────────────────────────────────────────────────────────�
+│                      │╭ Details ─────────────────────────────────────────────────────�
+│                      ││ loose · loose                                                                                │
+│                      ││ state       collected                                                                        │
+│                      ││ packages    1                                                                                │
+│                      ││ took        2 ms                                                                             │
+│                      ││ shown       yes                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+│                      ││                                                                                              │
+╰──────────────────────╯╰─────────────────────────────────────────�
+ 1 of 3 · sort installed · recent                      space  toggle   enter  only this   a  all   tab  back   ?  help  
+== keys: ?
+ pkgs   All 3   Recent 7d 1   Diff   Dups                                                                  ● live 18:21 
+ / filter by name or command                                                                                 3 packages 
+╭ Sources ─────────────╮╭ Recent · 7d ───────────────────────────────────────────
+│ 1 ● apt       1 ╭ Keys ────────────────────────────────────────────────────────�
+│ 2 ● loose     1 │ Move                                     Views                                   │                 │
+│ 3 ● cargo     – │  j k ↓ ↑    down, up                      n  N       recent, cycle its window    │gent             │
+│                 │  g G        first, last                   d          diff since newest snapshot  │                 │
+│                 │  PgDn PgUp  page                          Esc        back to all                 │                 │
+│                 │  ^d ^u      half a page                   D          duplicate commands          │                 │
+│                 │  Enter      show or hide details          [ ]        previous, next view         │                 │
+│                 │                                                                                  │                 │
+│                 │ Find                                     Copy to the clipboard                   │                 │
+│                 │  /          filter by name or command     x          remove command              │                 │
+│                 │  Esc        clear filter, back to all     u          upgrade command             │                 │
+│                 │  ↑ ↓        move while typing             i          info command                │                 │
+│                 │  s  o       next sort key, reverse it     y  Y       path, name                  │                 │
+│                 │                                                                                  │─────────────────╯
+│                 │ Sources                                  Other                                   │─────────────────╮
+│                 │  1-9 0      toggle the nth source         r          refresh from pkgs           │                 │
+│                 │  Tab ←      focus the list                w          write a snapshot            │                 │
+│                 │  Space      toggle the focused source     ?          this help                   │                 │
+│                 │  Enter      only the focused source       q          quit                        │                 │
+│                 │  a  S       all on, hide the list                                                │                 │
+│                 │                                                                                  │                 │
+│                 │ The copy keys put a command on the clipboard. Nothing is ever run.               │                 │
+│                 │ clipboard osc52   pkgs ~/.local/bin/pkgs   pkgs-tui x                            │                 │
+│                 ╰───────────────────────────────────────────────────────────
+│                      ││                                                                                              │
+╰──────────────────────╯╰─────────────────────────────────────────�
+ 1 of 3 · sort installed · recent                      space  toggle   enter  only this   a  all   tab  back   ?  help  

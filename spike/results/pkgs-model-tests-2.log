@@ -1,0 +1,350 @@
+# pkgs model tests  2026-12-04T22:51:46+0200  bash 5.2.21(1)-release
+## pass 1: default options
+shell options: hB
+PASS epoch [1970-01-01T00:00:00+00:00]
+PASS epoch [1970-01-01T02:00:00+02:00]
+PASS epoch [2026-09-23T15:40:12+02:00]
+PASS epoch [2026-09-23T13:40:12Z]
+PASS epoch [2026-09-23T13:40:12.250Z]
+PASS epoch [2026-09-23T08:40:12-05:00]
+PASS epoch [2026-09-23T15:40:12+0200]
+PASS epoch [2024-02-29T00:00:00+00:00]
+PASS epoch [2026-09-23T15:40:12]
+PASS epoch [2026-13-23T15:40:12+02:00]
+PASS epoch [yesterday]
+PASS epoch []
+PASS epoch rejects 3-part offset
+PASS epoch rejects 1-digit seconds
+PASS epoch accepts seconds-less stamp
+PASS relative age 0
+PASS relative age 59
+PASS relative age 60
+PASS relative age 3599
+PASS relative age 18000
+PASS relative age 169200
+PASS relative age 518400
+PASS relative age 5097600
+PASS relative age 7776000
+PASS relative age 63072005
+PASS relative age -500
+PASS absolute
+PASS absolute_short pads the day
+PASS absolute rejects junk
+PASS recency day
+PASS recency week
+PASS recency month
+PASS recency older
+PASS hhmm = chars 11..15 of generated_at
+PASS set_now
+PASS esc: load status
+PASS esc: name unescaped
+PASS esc: BMP, astral and surrogate-pair escapes become UTF-8
+PASS esc: bins keep a tab, US-joined
+PASS esc: extra flat_value, sorted keys
+PASS esc: null installed_at -> empty epoch
+PASS lone high surrogate -> U+FFFD
+PASS \u0000 -> U+FFFD
+PASS lone low surrogate -> U+FFFD
+PASS even backslash run before the closing quote ends the string
+PASS version ending in an escaped backslash
+PASS single trailing backslash
+PASS whitespace-heavy line: status
+PASS whitespace-heavy line: rows
+PASS unknown nested field skipped, later field kept
+PASS bins parsed through spaces
+PASS missing optional fields default
+PASS requested:false
+PASS null version: HASVER 0
+PASS empty-string version: HASVER 1
+PASS commands
+PASS null bins/commands/extra are empty
+PASS PK_ID uses instance_id when present
+PASS PK_ID fallback is non-empty and distinct
+PASS a source reported twice replaces its rows (N)
+PASS rows follow source-event order after replacement
+PASS SRC_ROWS tracks held rows
+PASS RUN_EXIT
+PASS RUN_GENERATED
+PASS an errored source leaves its rows alone
+PASS source error text
+PASS source state error
+PASS RUN_EXIT 3
+PASS jsonl-full: status
+PASS jsonl-full: 499 rows
+PASS jsonl-full: 12 sources
+PASS jsonl-full: first source
+PASS jsonl-full: apt count/duration
+PASS jsonl-full: RUN_EXIT
+PASS adapter-error: 473 rows (snap errored, rows untouched)
+PASS adapter-error: RUN_EXIT
+PASS adapter-error: snap error text
+PASS malformed: status 1
+PASS malformed: PK_ERR
+PASS malformed: rows before the bad line kept
+PASS schema 2: status 2
+PASS schema 2: PK_ERR
+PASS unreadable file: status 1
+PASS envelope-full: status
+PASS envelope-full: 499 rows
+PASS envelope-full: generated_at
+PASS envelope-empty: 0 rows, 12 sources
+PASS all 16 fields x 499 rows identical to the Python oracle
+PASS PK_LNAME is the lowered name for every row
+PASS sort fixture: 4 rows
+PASS name ignores case
+PASS name reversed
+PASS installed: newest first, nulls last
+PASS installed reversed keeps nulls last
+PASS source then name
+PASS version numeric-aware, nulls last (0.9.9 < 0.74.4)
+PASS version reversed keeps nulls last
+PASS version_cmp 1.9 vs 1.10
+PASS version_cmp 1.10 vs 1.9
+PASS version_cmp 2.0 vs 2.0
+PASS version_cmp 1.0 vs 1.0.1
+PASS version_cmp 1.2.3-1 vs 1.2.3-2
+PASS version_cmp 007 vs 7
+PASS version_cmp 1.0a vs 1.0b
+PASS version_cmp v2 vs 10
+PASS name sort: first 12 (golden all.txt order)
+PASS name sort: last 12 (golden all_end.txt order)
+PASS PK_ORDER is a permutation (499 distinct)
+PASS sort name rev=0: permutation of 499
+PASS sort name rev=1: permutation of 499
+PASS sort version rev=0: permutation of 499
+PASS sort version rev=1: permutation of 499
+PASS sort installed rev=0: permutation of 499
+PASS sort installed rev=1: permutation of 499
+PASS sort source rev=0: permutation of 499
+PASS sort source rev=1: permutation of 499
+PASS installed newest-first on the fixture (first two)
+PASS installed: epochs never increase across 499 rows
+PASS version: every null sorts after every version
+PASS source: non-decreasing
+PASS rank [ekphos] against [ekphos]
+PASS rank [EKPHOS] against [ekphos]
+PASS rank [ekp] against [ekphos]
+PASS rank [pho] against [ekphos]
+PASS rank [cmn] against [claude-monitor]
+PASS rank [eks] against [ekphos]
+PASS rank [xyz] against [ekphos]
+PASS rank [ekphoss] against [ekphos]
+PASS rank [] against [ekphos]
+PASS rank [  rg ] against [rg]
+PASS positions cmn in claude-monitor
+PASS positions pho in ekphos
+PASS positions: no match returns 1
+PASS positions are case-insensitive
+PASS positions count characters, not bytes
+PASS match_row: exact bin beats name subsequence
+PASS match_row: prefix on name, no bin hit
+PASS match_row: no match
+PASS name wins a tie
+PASS bin match is case-insensitive, hit bin text is the original
+PASS bin subsequence
+PASS empty query: all rows
+PASS counts: all
+PASS counts: recent (7d)
+PASS filter rg: 54 matches (golden all_filter_rg.txt)
+PASS filter rg: first 12 with hit bins
+PASS recent view: 33 rows
+PASS recent view by installed: first 12 (golden recent.txt)
+PASS oracle: filter [rg] same rows, same order (54)
+PASS oracle: filter [a] same rows, same order (245)
+PASS oracle: filter [e] same rows, same order (301)
+PASS oracle: filter [git] same rows, same order (17)
+PASS oracle: filter [cargo] same rows, same order (2)
+PASS oracle: filter [xyz] same rows, same order (1)
+PASS oracle: filter [lib] same rows, same order (145)
+PASS oracle: filter [pk] same rows, same order (20)
+PASS oracle: filter [ZSH] same rows, same order (2)
+PASS oracle: filter [zq] same rows, same order (0)
+PASS oracle: filter [lib-x] same rows, same order (3)
+PASS oracle: filter [x ] same rows, same order (99)
+PASS oracle: filter [ g] same rows, same order (152)
+PASS typing 'ripgrep' char by char equals cold filters at every step
+PASS typing 'pkgconfig' char by char equals cold filters at every step
+PASS typing 'gst' char by char equals cold filters at every step
+PASS typing 'libx' char by char equals cold filters at every step
+PASS backspace rg -> r equals a cold filter
+PASS unchecking apt removes its 351 rows
+PASS counts follow the source mask: all
+PASS re-checking apt restores them
+PASS window 1d < 7d (26 < 33)
+PASS window all: recent count = rows with a timestamp
+SUMMARY pass=171 fail=0 total=171
+## pass 2: set -u (bash -u)
+shell options: huB
+PASS epoch [1970-01-01T00:00:00+00:00]
+PASS epoch [1970-01-01T02:00:00+02:00]
+PASS epoch [2026-09-23T15:40:12+02:00]
+PASS epoch [2026-09-23T13:40:12Z]
+PASS epoch [2026-09-23T13:40:12.250Z]
+PASS epoch [2026-09-23T08:40:12-05:00]
+PASS epoch [2026-09-23T15:40:12+0200]
+PASS epoch [2024-02-29T00:00:00+00:00]
+PASS epoch [2026-09-23T15:40:12]
+PASS epoch [2026-13-23T15:40:12+02:00]
+PASS epoch [yesterday]
+PASS epoch []
+PASS epoch rejects 3-part offset
+PASS epoch rejects 1-digit seconds
+PASS epoch accepts seconds-less stamp
+PASS relative age 0
+PASS relative age 59
+PASS relative age 60
+PASS relative age 3599
+PASS relative age 18000
+PASS relative age 169200
+PASS relative age 518400
+PASS relative age 5097600
+PASS relative age 7776000
+PASS relative age 63072005
+PASS relative age -500
+PASS absolute
+PASS absolute_short pads the day
+PASS absolute rejects junk
+PASS recency day
+PASS recency week
+PASS recency month
+PASS recency older
+PASS hhmm = chars 11..15 of generated_at
+PASS set_now
+PASS esc: load status
+PASS esc: name unescaped
+PASS esc: BMP, astral and surrogate-pair escapes become UTF-8
+PASS esc: bins keep a tab, US-joined
+PASS esc: extra flat_value, sorted keys
+PASS esc: null installed_at -> empty epoch
+PASS lone high surrogate -> U+FFFD
+PASS \u0000 -> U+FFFD
+PASS lone low surrogate -> U+FFFD
+PASS even backslash run before the closing quote ends the string
+PASS version ending in an escaped backslash
+PASS single trailing backslash
+PASS whitespace-heavy line: status
+PASS whitespace-heavy line: rows
+PASS unknown nested field skipped, later field kept
+PASS bins parsed through spaces
+PASS missing optional fields default
+PASS requested:false
+PASS null version: HASVER 0
+PASS empty-string version: HASVER 1
+PASS commands
+PASS null bins/commands/extra are empty
+PASS PK_ID uses instance_id when present
+PASS PK_ID fallback is non-empty and distinct
+PASS a source reported twice replaces its rows (N)
+PASS rows follow source-event order after replacement
+PASS SRC_ROWS tracks held rows
+PASS RUN_EXIT
+PASS RUN_GENERATED
+PASS an errored source leaves its rows alone
+PASS source error text
+PASS source state error
+PASS RUN_EXIT 3
+PASS jsonl-full: status
+PASS jsonl-full: 499 rows
+PASS jsonl-full: 12 sources
+PASS jsonl-full: first source
+PASS jsonl-full: apt count/duration
+PASS jsonl-full: RUN_EXIT
+PASS adapter-error: 473 rows (snap errored, rows untouched)
+PASS adapter-error: RUN_EXIT
+PASS adapter-error: snap error text
+PASS malformed: status 1
+PASS malformed: PK_ERR
+PASS malformed: rows before the bad line kept
+PASS schema 2: status 2
+PASS schema 2: PK_ERR
+PASS unreadable file: status 1
+PASS envelope-full: status
+PASS envelope-full: 499 rows
+PASS envelope-full: generated_at
+PASS envelope-empty: 0 rows, 12 sources
+PASS all 16 fields x 499 rows identical to the Python oracle
+PASS PK_LNAME is the lowered name for every row
+PASS sort fixture: 4 rows
+PASS name ignores case
+PASS name reversed
+PASS installed: newest first, nulls last
+PASS installed reversed keeps nulls last
+PASS source then name
+PASS version numeric-aware, nulls last (0.9.9 < 0.74.4)
+PASS version reversed keeps nulls last
+PASS version_cmp 1.9 vs 1.10
+PASS version_cmp 1.10 vs 1.9
+PASS version_cmp 2.0 vs 2.0
+PASS version_cmp 1.0 vs 1.0.1
+PASS version_cmp 1.2.3-1 vs 1.2.3-2
+PASS version_cmp 007 vs 7
+PASS version_cmp 1.0a vs 1.0b
+PASS version_cmp v2 vs 10
+PASS name sort: first 12 (golden all.txt order)
+PASS name sort: last 12 (golden all_end.txt order)
+PASS PK_ORDER is a permutation (499 distinct)
+PASS sort name rev=0: permutation of 499
+PASS sort name rev=1: permutation of 499
+PASS sort version rev=0: permutation of 499
+PASS sort version rev=1: permutation of 499
+PASS sort installed rev=0: permutation of 499
+PASS sort installed rev=1: permutation of 499
+PASS sort source rev=0: permutation of 499
+PASS sort source rev=1: permutation of 499
+PASS installed newest-first on the fixture (first two)
+PASS installed: epochs never increase across 499 rows
+PASS version: every null sorts after every version
+PASS source: non-decreasing
+PASS rank [ekphos] against [ekphos]
+PASS rank [EKPHOS] against [ekphos]
+PASS rank [ekp] against [ekphos]
+PASS rank [pho] against [ekphos]
+PASS rank [cmn] against [claude-monitor]
+PASS rank [eks] against [ekphos]
+PASS rank [xyz] against [ekphos]
+PASS rank [ekphoss] against [ekphos]
+PASS rank [] against [ekphos]
+PASS rank [  rg ] against [rg]
+PASS positions cmn in claude-monitor
+PASS positions pho in ekphos
+PASS positions: no match returns 1
+PASS positions are case-insensitive
+PASS positions count characters, not bytes
+PASS match_row: exact bin beats name subsequence
+PASS match_row: prefix on name, no bin hit
+PASS match_row: no match
+PASS name wins a tie
+PASS bin match is case-insensitive, hit bin text is the original
+PASS bin subsequence
+PASS empty query: all rows
+PASS counts: all
+PASS counts: recent (7d)
+PASS filter rg: 54 matches (golden all_filter_rg.txt)
+PASS filter rg: first 12 with hit bins
+PASS recent view: 33 rows
+PASS recent view by installed: first 12 (golden recent.txt)
+PASS oracle: filter [rg] same rows, same order (54)
+PASS oracle: filter [a] same rows, same order (245)
+PASS oracle: filter [e] same rows, same order (301)
+PASS oracle: filter [git] same rows, same order (17)
+PASS oracle: filter [cargo] same rows, same order (2)
+PASS oracle: filter [xyz] same rows, same order (1)
+PASS oracle: filter [lib] same rows, same order (145)
+PASS oracle: filter [pk] same rows, same order (20)
+PASS oracle: filter [ZSH] same rows, same order (2)
+PASS oracle: filter [zq] same rows, same order (0)
+PASS oracle: filter [lib-x] same rows, same order (3)
+PASS oracle: filter [x ] same rows, same order (99)
+PASS oracle: filter [ g] same rows, same order (152)
+PASS typing 'ripgrep' char by char equals cold filters at every step
+PASS typing 'pkgconfig' char by char equals cold filters at every step
+PASS typing 'gst' char by char equals cold filters at every step
+PASS typing 'libx' char by char equals cold filters at every step
+PASS backspace rg -> r equals a cold filter
+PASS unchecking apt removes its 351 rows
+PASS counts follow the source mask: all
+PASS re-checking apt restores them
+PASS window 1d < 7d (26 < 33)
+PASS window all: recent count = rows with a timestamp
+SUMMARY pass=171 fail=0 total=171
+## overall: pass1 exit 0, pass2 exit 0

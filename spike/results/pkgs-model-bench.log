@@ -1,0 +1,44 @@
+# pkgs model bench  2026-12-04T18:12:49+0200  bash 5.2.21(1)-release  LC_ALL=C
+
+## load (jsonl-full.txt, 499 rows), 3 runs
+load_jsonl run 1: 634.302 ms  N=499
+load_jsonl run 2: 629.065 ms  N=499
+load_jsonl run 3: 629.891 ms  N=499
+
+## sort, 499 rows (PK_ORDER built; 1st = cold, then 4 warm calls, ms)
+sort name rev=0: 46.126 1.409 1.377 1.309 1.337 
+sort name rev=1: 58.701 9.576 9.628 9.667 10.410 
+sort version rev=0: 137.505 48.645 47.227 48.901 44.151 
+sort version rev=1: 126.323 45.610 45.690 45.905 51.863 
+sort installed rev=0: 56.535 6.281 5.868 5.633 5.804 
+sort installed rev=1: 53.457 6.360 6.318 6.884 6.266 
+sort source rev=0: 57.493 8.188 7.541 8.125 7.828 
+sort source rev=1: 54.748 7.510 7.765 7.178 7.333 
+
+## filter per keystroke, 499 rows (fixture), recent view too
+499 first round: query 'p' -> 194 rows, 9.243 ms
+499 first round: query 'pk' -> 20 rows, 6.882 ms
+499 first round: query 'pk1' -> 1 rows, 1.247 ms
+499 first round: query 'pk1t' -> 0 rows, 0.812 ms
+499 'p': best 8.387 ms, worst 9.531 ms over 7 rounds
+499 'pk': best 6.614 ms, worst 11.406 ms over 7 rounds
+499 'pk1': best 1.241 ms, worst 1.529 ms over 7 rounds
+499 'pk1t': best 0.807 ms, worst 1.105 ms over 7 rounds
+499 worst keystroke: 11.406 ms (budget 16 ms applies to the 2000-row run)
+499 cold full query 'pk1t' (no narrowing): 8.023 ms -> 0 rows
+499 clear query: 1.915 ms
+499 recent view, empty query: 7.608 ms -> 33 rows
+
+## filter per keystroke, 2000 rows (perf.rs replica, typing p k 1 t)
+load_envelope 2000 rows: 2314.933 ms  N=2000
+2000 first round: query 'p' -> 2000 rows, 19.422 ms
+2000 first round: query 'pk' -> 2000 rows, 20.598 ms
+2000 first round: query 'pk1' -> 1271 rows, 19.088 ms
+2000 first round: query 'pk1t' -> 293 rows, 10.179 ms
+2000 'p': best 19.422 ms, worst 21.466 ms over 7 rounds
+2000 'pk': best 20.598 ms, worst 22.376 ms over 7 rounds
+2000 'pk1': best 18.517 ms, worst 19.801 ms over 7 rounds
+2000 'pk1t': best 10.114 ms, worst 11.040 ms over 7 rounds
+2000 worst keystroke: 22.376 ms (budget 16 ms applies to the 2000-row run)
+2000 cold full query 'pk1t' (no narrowing): 15.044 ms -> 293 rows
+2000 clear query: 2.598 ms

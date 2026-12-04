@@ -1,0 +1,13 @@
+all load+init 699325 us, keys 12 us, first frame 54257 us
+PASS all
+all_filter_rg load+init 728625 us, keys 18408 us, first frame 55103 us
+PASS all_filter_rg
+all_end load+init 682511 us, keys 61 us, first frame 53293 us
+PASS all_end
+recent load+init 714966 us, keys 12493 us, first frame 54925 us
+PASS recent
+compact load+init 689984 us, keys 13 us, first frame 22467 us
+PASS compact
+help load+init 689387 us, keys 58 us, first frame 72056 us
+PASS help
+pass 6 fail 0

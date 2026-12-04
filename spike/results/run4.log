@@ -1,0 +1,15 @@
+idle: 200x50 cells=10000 stream=15492B mismatches=0
+dash: 200x50 cells=10000 stream=35133B mismatches=0
+half: 200x50 cells=10000 stream=5360497B mismatches=0
+grad: 200x50 cells=10000 stream=11122092B mismatches=0
+half vs ehalf: 200x50 mismatches=0
+grad vs egrad: 200x50 mismatches=0
+
+median of 3 runs, 200x50, 30 frames each (us/frame)
+scn        draw    flush    total      fps      bytes  first_flush
+idle       2531      411     2942      339          0        98976
+dash       2758     5997     8755      114        638       100020
+half      19208    76011    95219       10     172656       121412
+grad      33423   133843   167266        5     358772       119302
+ehalf     21072    30271    51343       19     181370       100312
+egrad     35755    23940    59695       16     361596        83988

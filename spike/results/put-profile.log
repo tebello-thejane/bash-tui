@@ -1,0 +1,14 @@
+tui::put ascii10                           77806 ns
+  tui::cells ascii10                       11252 ns
+  tui::put_cells n=10                      45670 ns
+tui::put utf8 (7 cols)                     87844 ns
+empty fn, 5 args                            1700 ns
+copy 800B array elem                        2476 ns
+splice row (2 substr + assign)              6752 ns
+assoc REP substr                            1588 ns
+[[ == ]] 800B equal                         6126 ns
+[ = ] 800B equal                            6447 ns
+[[ == ]] 10.4KB equal                      65497 ns
+[ = ] 10.4KB equal                         69954 ns
+substr 2KB of 10.4KB                       13150 ns
+patsub ???? prefix-SGR (10 cells)           3480 ns

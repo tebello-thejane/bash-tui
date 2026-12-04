@@ -1,0 +1,13 @@
+all load+init 690468 us, keys 32 us, first frame 76555 us
+FAIL all (./pkgs/../results/golden/all.diff)
+all_filter_rg load+init 719758 us, keys 16752 us, first frame 75455 us
+FAIL all_filter_rg (./pkgs/../results/golden/all_filter_rg.diff)
+all_end load+init 682729 us, keys 96 us, first frame 83180 us
+FAIL all_end (./pkgs/../results/golden/all_end.diff)
+recent load+init 705235 us, keys 11971 us, first frame 75295 us
+FAIL recent (./pkgs/../results/golden/recent.diff)
+compact load+init 683121 us, keys 17 us, first frame 36124 us
+FAIL compact (./pkgs/../results/golden/compact.diff)
+help load+init 683869 us, keys 67 us, first frame 100971 us
+FAIL help (./pkgs/../results/golden/help.diff)
+pass 0 fail 6

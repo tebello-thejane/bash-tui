@@ -1,0 +1,6 @@
+rep 1: key 90  render 11734  flush 11420  bytes 1076 | filter=171 table=4657 details=3046 header=874 sidebar=1685 footer=894 columns=45
+rep 2: key 41  render 11114  flush 10542  bytes 967 | filter=165 table=4202 details=3133 header=776 sidebar=1623 footer=908 columns=41
+rep 3: key 40  render 10713  flush 10591  bytes 963 | filter=169 table=3766 details=2923 header=1065 sidebar=1580 footer=882 columns=42
+rep 1: key 87  render 19089  flush 11989  bytes 977 | filter=170 table=9865 details=4739 header=852 sidebar=1980 footer=1025 columns=49
+rep 2: key 41  render 17226  flush 12046  bytes 953 | filter=162 table=8379 details=4532 header=770 sidebar=2059 footer=1021 columns=42
+rep 3: key 41  render 17721  flush 11261  bytes 1057 | filter=169 table=8776 details=4640 header=834 sidebar=1951 footer=1025 columns=42

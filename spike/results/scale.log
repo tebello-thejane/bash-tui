@@ -1,0 +1,7 @@
+len=  10  pad ?->4B      3 us | strip \1 (4x len)      4 us | strip cntrl      2 us | non-ascii test     1 us
+len=  40  pad ?->4B      6 us | strip \1 (4x len)     10 us | strip cntrl      3 us | non-ascii test     2 us
+len= 160  pad ?->4B     19 us | strip \1 (4x len)     38 us | strip cntrl      7 us | non-ascii test     3 us
+len= 640  pad ?->4B     65 us | strip \1 (4x len)    187 us | strip cntrl     23 us | non-ascii test     9 us
+out+=  1000 x 34B:   1547 us total (1 us/append)
+out+=  4000 x 34B:   9739 us total (2 us/append)
+out+= 16000 x 34B:  59227 us total (3 us/append)

@@ -1,0 +1,6 @@
+changed-rows 30 rep 1: key 81  render 13289  flush 10269  bytes 1076 | tui::_render_row=4792 filter=207 tui::_splice=2469 table=4896 tui::cells=2122 details=3739 header=1011 tui::_emit=2654 sidebar=1920 footer=1126 columns=44
+changed-rows 10 rep 2: key 45  render 12656  flush 9570  bytes 967 | tui::_render_row=4429 filter=231 tui::_splice=2279 table=4300 tui::cells=2194 details=4032 header=964 tui::_emit=2358 sidebar=1635 footer=1145 columns=44
+changed-rows 10 rep 3: key 43  render 12971  flush 12852  bytes 963 | tui::_render_row=5905 filter=208 tui::_splice=3075 table=4469 tui::cells=2150 details=3772 header=1036 tui::_emit=2743 sidebar=1889 footer=1216 columns=43
+changed-rows 60 rep 1: key 82  render 19930  flush 11269  bytes 977 | tui::_render_row=6042 filter=210 tui::_splice=3362 table=9684 tui::cells=2111 details=5060 header=1123 tui::_emit=1990 sidebar=2050 footer=1375 columns=44
+changed-rows 8 rep 2: key 47  render 18567  flush 11428  bytes 953 | tui::_render_row=6204 filter=195 tui::_splice=3402 table=8671 tui::cells=2060 details=5090 header=969 tui::_emit=1928 sidebar=2011 footer=1290 columns=43
+changed-rows 7 rep 3: key 49  render 18633  flush 10433  bytes 1057 | tui::_render_row=4984 filter=207 tui::_splice=2780 table=8645 tui::cells=1999 details=5059 header=928 tui::_emit=2614 sidebar=2113 footer=1341 columns=42

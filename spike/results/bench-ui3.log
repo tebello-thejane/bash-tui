@@ -1,0 +1,17 @@
+rep 1
+ fixture 499, 120x30, filter /rg then nav
+  first frame (load+init+render+flush) 749955 us, 499 rows
+  keys /:10491 r:48539 g:44099 j:30178 j:13562 j:6650 esc:35807 j:18413 j:18254 G:39816 g:32915
+  worst 48539 us, visible 499
+ fixture 499, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 843021 us, 499 rows
+  keys /:19782 p:144456 k:101672 1:41825 t:21144
+  worst 144456 us, visible 0
+ synth 2000, 200x60, perf.rs keys
+  first frame (load+init+render+flush) 2546214 us, 2000 rows
+  keys /:18342 p:117401 k:116338 1:154407 t:141374
+  worst 154407 us, visible 293
+ synth 2000, 200x60, nav
+  first frame (load+init+render+flush) 2514490 us, 2000 rows
+  keys j:27499 j:27984 j:26405 pgdn:96340 pgdn:121942 G:116416 g:87501 s:237860 s:191211
+  worst 237860 us, visible 2000
