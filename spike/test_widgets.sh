@@ -36,5 +36,8 @@ ok block5 "${rows[5]}" "            ╰────────╯              
 tui::ln; tui::ln_add "ab"; tui::ln_add "hello world"; tui::ln_fit 8 "" 2; tui::ln_add "|"; lw; ok fit-from "$REPLY" "abhello w…||11|22"
 tui::ln; tui::ln_cell "hello world" 8; tui::ln_cell "ab" 4; tui::ln_cell "日本語" 4; tui::ln_cell "" 2; lw; ok cell "$REPLY" "hello w…ab  日…   |18|36"
 tui::ln; tui::ln_cell_left "/usr/local/bin/agent" 13; tui::ln_cell_left "/usr/bin/rg" 13; lw; ok cell-left "$REPLY" "…al/bin/agent/usr/bin/rg  |26|52"
+tui::clear; tui::put 0 0 ''; tui::put 0 1 $'\2\3'; tui::put 0 2 after; tui::flush   # an empty text used to end the script
+mapfile -t rows < <(tui::dump)
+ok put-empty "${rows[0]// /}${rows[1]// /}|${rows[2]%% *}" "|after"
 printf 'pass %d fail %d\n' "$pass" "$fail"
 (( fail == 0 ))

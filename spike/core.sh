@@ -111,10 +111,12 @@ tui::resize() { # W H
 
 tui::clear() { TUI_KEY=() TUI_OIDX=() TUI_O=() TUI_ENC=() TUI_NO=0; }
 
-# tui::put X Y TEXT [STYLE-ID]
+# tui::put X Y TEXT [STYLE-ID] — an empty TEXT draws nothing (it cannot be a cache key at flush)
 tui::put() {
   (( $2 >= 0 && $2 < TUI_H )) || return 0
-  local p=T$'\2'$1$'\2'${4:-$TUI_DEF}$'\2'${3//[$'\2\3']/}
+  local p=${3//[$'\2\3']/}
+  [[ -n $p ]] || return 0
+  p=T$'\2'$1$'\2'${4:-$TUI_DEF}$'\2'$p
   TUI_KEY[$2]+=$p$'\3'
   TUI_O[TUI_NO]=$p TUI_OIDX[$2]+=" $TUI_NO"
   TUI_NO+=1
